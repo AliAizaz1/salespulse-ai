@@ -1,0 +1,30 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Local JSON Databases & Backups (NEVER commit)
+data/database.json
+data/*.backup*.json
+data/*.bak.json
+
+# Runtime / IDE / Platform Artifacts
+port.json
+.vercel
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+# Local Agent Resources & Temporary Tests
+.agents/
+scratch/
+
+# Python Cache
+__pycache__/
+*.py[cod]
